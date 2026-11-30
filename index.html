@@ -3,18 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1F2A33">
+  <meta name="theme-color" content="#0A0A0A">
   <meta name="robots" content="noindex">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <link rel="icon" href="logo.jpg">
   <title>Monthly vehicle checklist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
-    <img src="logo.jpg" alt="Gaia" class="logo" width="96" height="45">
     <h1 id="checkTitle">Monthly vehicle checklist</h1>
+    <span class="pill-soft">Operations</span>
   </header>
+  <div class="brand">
+    <div class="logo-panel">
+      <span class="logo" aria-label="Gaia Underfloor Heating"><span class="orb" aria-hidden="true"></span><span class="wordmark" aria-hidden="true">gaia</span></span>
+      <span class="logo-text"><span class="logo-sub">Underfloor Heating</span><span class="logo-app">Monthly vehicle check</span></span>
+    </div>
+  </div>
 
   <!-- ===================== FORM ===================== -->
   <main id="formScreen" class="screen">

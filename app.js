@@ -899,8 +899,8 @@
 
     const PW = 210, PH = 297, M = 15, CW = PW - 2 * M, FOOT = 14;
     const C = {
-      ink: [31, 42, 51], muted: [85, 99, 110], line: [170, 180, 188], head: [217, 217, 217],
-      fail: [179, 38, 30], failBg: [252, 235, 234], panel: [242, 244, 246], hivis: [242, 194, 48],
+      ink: [42, 37, 36], muted: [107, 97, 96], line: [210, 196, 193], head: [241, 232, 230],
+      fail: [179, 38, 30], failBg: [252, 235, 234], panel: [247, 241, 240], hivis: [179, 48, 31],
     };
     const d = detailValues();
     const warnings = [];
