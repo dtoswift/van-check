@@ -61,7 +61,7 @@ window.VAN_CHECK_TEMPLATE = {
     { reg: 'EN75 BKK', make: 'Skoda Enyaq', fuel: 'Electric' },
     { reg: 'DY76 OBM', make: 'Vauxhall Vivaro', fuel: 'Diesel' },
     { reg: 'BK25 AKJ', make: 'VW ID.3', fuel: 'Electric' },
-    { reg: 'MH25 AXT', make: 'VW Tiguan', fuel: 'Electric' }, // check: see note
+    { reg: 'MH25 AXT', make: 'VW Tiguan', fuel: 'Petrol' }, // check: see note
   ],
 
   // Header lines of the paper form, in order, plus Fuel type. Driver and Date
